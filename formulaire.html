@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Création de compte</title>
+    <link rel="stylesheet" href="creation-compte.css">
+    <style>
+    <>
+    body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* En-tête */
+.header {
+    background-color: #e6e6e6;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Conteneur */
+.container {
+    width: 75%;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Règles */
+.rules {
+    color: red;
+    margin-bottom: 30px;
+}
+
+.rules li {
+    margin-bottom: 10px;
+}
+
+/* Lignes formulaire */
+.row {
+    margin-bottom: 20px;
+}
+
+.row label {
+    display: inline-block;
+    width: 35%;
+    padding: 10px;
+    background-color: #f7f7f7;
+    vertical-align: top;
+}
+
+.row input,
+.row select {
+    display: inline-block;
+    width: 60%;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Zone captcha */
+.captcha-zone {
+    margin-left: 35%;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+
+.captcha-img {
+    display: inline-block;
+    margin-left: 20px;
+    padding: 15px 30px;
+    font-size: 22px;
+    letter-spacing: 5px;
+    background-color: #eee;
+    font-weight: bold;
+    text-decoration: line-through;
+}
+
+/* Boutons */
+.buttons {
+    text-align: center;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.regen {
+    background-color: #5bc0de;
+}
+
+.validate {
+    background-color: #5cb85c;
+}
+
+.cancel {
+    background-color: #d9534f;
+}
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Création de votre compte d'accès</h1>
+    </div>
+
+    <div class="container">
+
+        <ul class="rules">
+            <li>Tous les champs sont obligatoires</li>
+            <li>Le mot de passe doit contenir 8 caractères minimum avec un mélange de chiffres et de lettres.</li>
+        </ul>
+
+        <form>
+
+            <div class="row">
+                <label>Type d'identifiant :</label>
+                <select>
+                    <option>Sélectionnez le type d'identifiant</option>
+                    <option>Matricule</option>
+                    <option>Email</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <label>Votre Identifiant :</label>
+                <input type="text" placeholder="Votre Identifiant">
+            </div>
+
+            <div class="row">
+                <label>Nom :</label>
+                <input type="text" placeholder="Nom de famille">
+            </div>
+
+            <div class="row">
+                <label>Prénoms :</label>
+                <input type="text" placeholder="Prénoms">
+            </div>
+
+            <div class="row">
+                <label>Mot de passe :</label>
+                <input type="password" placeholder="Créer un mot de passe">
+            </div>
+
+            <div class="row">
+                <label>Confirmation du mot de passe :</label>
+                <input type="password" placeholder="Confirmer votre mot de passe">
+            </div>
+
+            <div class="row">
+                <label>E-mail Personnel :</label>
+                <input type="email" placeholder="E-mail personnel">
+            </div>
+
+            <div class="row">
+                <label>Captcha :</label>
+                <input type="text" placeholder="Saisissez les caractères ci-dessous">
+            </div>
+
+            <!-- Captcha visuel -->
+            <div class="captcha-zone">
+                <button type="button" class="btn regen">Régénérer</button>
+                <span class="captcha-img">X9G4W</span>
+            </div>
+
+            <!-- Boutons -->
+            <div class="buttons">
+                <button class="btn validate">Valider</button>
+                <button class="btn cancel" type="reset">Annuler</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
